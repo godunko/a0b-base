@@ -17,12 +17,11 @@
 --   * conversions between `Address` and `System.Address`
 
 pragma Ada_2022;
-pragma Restrictions (No_Elaboration_Code);
 
 with System.Storage_Elements;
 
 package A0B.Storage
-  with Pure, SPARK_Mode
+  with Pure, SPARK_Mode, No_Elaboration_Code_All
 is
 
    use type System.Address;
