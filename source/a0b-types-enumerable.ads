@@ -23,6 +23,7 @@ is
    type Enumerable_7 is mod 2 ** 7 with Size => 7;
    type Enumerable_8 is mod 2 ** 8 with Size => 8;
    type Enumerable_16 is mod 2 ** 16 with Size => 16;
+   type Enumerable_21 is mod 2 ** 21 with Size => 21;
 
    overriding function "+"
      (Right : Enumerable_1) return Enumerable_1 is abstract;
@@ -347,5 +348,41 @@ is
    overriding function "xor"
      (Left  : Enumerable_16;
       Right : Enumerable_16) return Enumerable_16 is abstract;
+
+   overriding function "+"
+     (Right : Enumerable_21) return Enumerable_21 is abstract;
+   overriding function "-"
+     (Right : Enumerable_21) return Enumerable_21 is abstract;
+   overriding function "not"
+     (Right : Enumerable_21) return Enumerable_21 is abstract;
+   overriding function "+"
+     (Left  : Enumerable_21;
+      Right : Enumerable_21) return Enumerable_21 is abstract;
+   overriding function "-"
+     (Left  : Enumerable_21;
+      Right : Enumerable_21) return Enumerable_21 is abstract;
+   overriding function "*"
+     (Left  : Enumerable_21;
+      Right : Enumerable_21) return Enumerable_21 is abstract;
+   overriding function "/"
+     (Left  : Enumerable_21;
+      Right : Enumerable_21) return Enumerable_21 is abstract;
+   overriding function "**"
+     (Left  : Enumerable_21; Right : Natural) return Enumerable_21 is abstract;
+   overriding function "mod"
+     (Left  : Enumerable_21;
+      Right : Enumerable_21) return Enumerable_21 is abstract;
+   overriding function "rem"
+     (Left  : Enumerable_21;
+      Right : Enumerable_21) return Enumerable_21 is abstract;
+   overriding function "and"
+     (Left  : Enumerable_21;
+      Right : Enumerable_21) return Enumerable_21 is abstract;
+   overriding function "or"
+     (Left  : Enumerable_21;
+      Right : Enumerable_21) return Enumerable_21 is abstract;
+   overriding function "xor"
+     (Left  : Enumerable_21;
+      Right : Enumerable_21) return Enumerable_21 is abstract;
 
 end A0B.Types.Enumerable;
